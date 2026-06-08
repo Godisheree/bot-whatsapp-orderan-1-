@@ -1,0 +1,12 @@
+# Ignore node_modules
+node_modules/
+
+# Ignore authentication state folder
+auth_state/
+
+# Ignore Gemini CLI settings
+.gemini/
+
+# Ignore image files and archives
+*.png
+*.rar

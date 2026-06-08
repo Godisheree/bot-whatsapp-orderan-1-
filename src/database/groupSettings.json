@@ -1,0 +1,26 @@
+{
+  "120363426159636206@g.us": {
+    "welcome": true,
+    "goodbye": false,
+    "customWelcome": "",
+    "customGoodbye": "",
+    "openSchedule": "13:16",
+    "closeSchedule": "13:17"
+  },
+  "120363425459556931@g.us": {
+    "welcome": true,
+    "goodbye": true,
+    "customWelcome": "AH ah hhhh @user",
+    "customGoodbye": "bjir si bro kluar @user",
+    "openSchedule": "13:24",
+    "closeSchedule": "13:25"
+  },
+  "120363427197991524@g.us": {
+    "welcome": true,
+    "goodbye": true,
+    "customWelcome": "*HALLO,* @user\n\n*WELCOME TO THE GROUP‼️HOPE YOU ENJOY BEING HERE AND FEEL FREE TO JOIN THE CONVERSATION ANYTIME*\n\n*ᴋᴀʀᴛᴜ ɪɴᴛʀᴏ (ᴡᴀᴊɪʙ ᴅɪ ɪsɪ) !!*\n\n╰┈➤ ɴᴀᴍᴇ        ⨾\n╰┈➤ ʟɪɴᴇ          ⨾\n╰┈➤ ɢᴇɴᴅᴇʀ     ⨾\n╰┈➤ ᴄɪᴛʏ          ⨾\n╰┈➤ ʙɪᴀs          ⨾\n╰┈➤ ᴄᴘ ғᴀᴠ       ⨾\n\n*ᴡᴇʟᴄᴏᴍᴇ, ᴇɴᴊᴏʏ ʏᴏᴜʀ ɢʀᴏᴜᴘ 🇹🇭*",
+    "customGoodbye": "*GOODBYE‼️ @user THANK YOU  FOR BEING PART OF OUR GROUP 🤍*",
+    "openSchedule": "07:00",
+    "closeSchedule": "22:00"
+  }
+}
